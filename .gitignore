@@ -1,0 +1,31 @@
+# 운영체제 파일
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 에디터/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 의존성
+node_modules/
+package-lock.json
+
+# 빌드 결과물
+dist/
+build/
+
+# 환경변수
+.env
+.env.local
+
+# 로그
+*.log
+npm-debug.log*
+
+# 참고용 스크린샷 (저장소 용량 절약 - 디자인 참고용이라 제외)
+스크린샷*.png
+screenshot*.png
