@@ -6,6 +6,7 @@ desktop.ini
 # 에디터/IDE
 .vscode/
 .idea/
+.claude/
 *.swp
 *.swo
 *~
